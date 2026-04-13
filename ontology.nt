@@ -1,0 +1,1034 @@
+<http://www.example.org/eumdc> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+<http://www.example.org/eumdc> <http://www.w3.org/2002/07/owl#versionIRI> <http://www.example.org/eumdc/1.1> .
+<http://www.example.org/eumdc> <http://purl.org/dc/terms/created> "2026-04-07"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://www.example.org/eumdc> <http://purl.org/dc/terms/creator> "Heiner Abella Alvarez"@en .
+<http://www.example.org/eumdc> <http://purl.org/dc/terms/description> "Ontology modelling the European catalogue of high-risk medical devices and in-vitro diagnostic devices under MDR (EU 2017/745) and IVDR (EU 2017/746) regulations. It covers devices, manufacturers, risk classes, identified risks, reported incidents and field safety corrective actions (FSCA)."@en .
+<http://www.example.org/eumdc> <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by/4.0/> .
+<http://www.example.org/eumdc> <http://purl.org/dc/terms/title> "European Medical Device Catalogue Ontology (EUMDC-Onto)"@en .
+<http://www.example.org/eumdc> <http://purl.org/vocab/vann/preferredNamespacePrefix> "eumdc" .
+<http://www.example.org/eumdc> <http://purl.org/vocab/vann/preferredNamespaceUri> "http://www.example.org/eumdc#" .
+<http://www.example.org/eumdc> <http://www.w3.org/2000/01/rdf-schema#label> "EUMDC-Onto"@en .
+<http://www.example.org/eumdc> <http://www.w3.org/2002/07/owl#versionInfo> "1.1" .
+# 
+# 
+# #################################################################
+# #
+# #    Annotation properties
+# #
+# #################################################################
+# 
+# 
+# http://purl.org/dc/terms/created
+<http://purl.org/dc/terms/created> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/creator
+<http://purl.org/dc/terms/creator> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/description
+<http://purl.org/dc/terms/description> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/license
+<http://purl.org/dc/terms/license> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/title
+<http://purl.org/dc/terms/title> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/vocab/vann/preferredNamespacePrefix
+<http://purl.org/vocab/vann/preferredNamespacePrefix> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/vocab/vann/preferredNamespaceUri
+<http://purl.org/vocab/vann/preferredNamespaceUri> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Datatypes
+# #
+# #################################################################
+# 
+# 
+# http://www.w3.org/2001/XMLSchema#date
+<http://www.w3.org/2001/XMLSchema#date> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Datatype> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Object Properties
+# #
+# #################################################################
+# 
+# 
+# http://www.example.org/eumdc#addressesIncident
+<http://www.example.org/eumdc#addressesIncident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.example.org/eumdc#addressesIncident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.example.org/eumdc#addressesIncident> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/eumdc#CorrectiveAction> .
+<http://www.example.org/eumdc#addressesIncident> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.example.org/eumdc#Incident> .
+<http://www.example.org/eumdc#addressesIncident> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a corrective action to the incident it addresses."@en .
+<http://www.example.org/eumdc#addressesIncident> <http://www.w3.org/2000/01/rdf-schema#label> "addresses incident"@en .
+# 
+# http://www.example.org/eumdc#belongsToCategory
+<http://www.example.org/eumdc#belongsToCategory> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.example.org/eumdc#belongsToCategory> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.example.org/eumdc#belongsToCategory> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/eumdc#Risk> .
+<http://www.example.org/eumdc#belongsToCategory> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.example.org/eumdc#RiskCategory> .
+<http://www.example.org/eumdc#belongsToCategory> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a risk to its broad risk category."@en .
+<http://www.example.org/eumdc#belongsToCategory> <http://www.w3.org/2000/01/rdf-schema#label> "belongs to category"@en .
+# 
+# http://www.example.org/eumdc#hasOpenFSCA
+<http://www.example.org/eumdc#hasOpenFSCA> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.example.org/eumdc#hasOpenFSCA> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/eumdc#Manufacturer> .
+<http://www.example.org/eumdc#hasOpenFSCA> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.example.org/eumdc#CorrectiveAction> .
+<http://www.example.org/eumdc#hasOpenFSCA> <http://www.w3.org/2000/01/rdf-schema#comment> "Inferred property relating a manufacturer to an open corrective action. Populated by SWRL Rule 2."@en .
+<http://www.example.org/eumdc#hasOpenFSCA> <http://www.w3.org/2000/01/rdf-schema#label> "has open FSCA"@en .
+# 
+# http://www.example.org/eumdc#hasRiskClass
+<http://www.example.org/eumdc#hasRiskClass> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.example.org/eumdc#hasRiskClass> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.example.org/eumdc#hasRiskClass> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/eumdc#Device> .
+<http://www.example.org/eumdc#hasRiskClass> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.example.org/eumdc#RiskClass> .
+<http://www.example.org/eumdc#hasRiskClass> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a device to its assigned regulatory risk class."@en .
+<http://www.example.org/eumdc#hasRiskClass> <http://www.w3.org/2000/01/rdf-schema#label> "has risk class"@en .
+# 
+# http://www.example.org/eumdc#involvesDevice
+<http://www.example.org/eumdc#involvesDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.example.org/eumdc#involvesDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.example.org/eumdc#involvesDevice> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/eumdc#Incident> .
+<http://www.example.org/eumdc#involvesDevice> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.example.org/eumdc#Device> .
+<http://www.example.org/eumdc#involvesDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates an incident to the device involved."@en .
+<http://www.example.org/eumdc#involvesDevice> <http://www.w3.org/2000/01/rdf-schema#label> "involves device"@en .
+# 
+# http://www.example.org/eumdc#involvesRisk
+<http://www.example.org/eumdc#involvesRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.example.org/eumdc#involvesRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.example.org/eumdc#involvesRisk> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/eumdc#Incident> .
+<http://www.example.org/eumdc#involvesRisk> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.example.org/eumdc#Risk> .
+<http://www.example.org/eumdc#involvesRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates an incident to the identified risk that materialized."@en .
+<http://www.example.org/eumdc#involvesRisk> <http://www.w3.org/2000/01/rdf-schema#label> "involves risk"@en .
+# 
+# http://www.example.org/eumdc#manufacturedBy
+<http://www.example.org/eumdc#manufacturedBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.example.org/eumdc#manufacturedBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.example.org/eumdc#manufacturedBy> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/eumdc#Device> .
+<http://www.example.org/eumdc#manufacturedBy> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.example.org/eumdc#Manufacturer> .
+<http://www.example.org/eumdc#manufacturedBy> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a device to its manufacturer."@en .
+<http://www.example.org/eumdc#manufacturedBy> <http://www.w3.org/2000/01/rdf-schema#label> "manufactured by"@en .
+# 
+# http://www.example.org/eumdc#reportedBy
+<http://www.example.org/eumdc#reportedBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.example.org/eumdc#reportedBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.example.org/eumdc#reportedBy> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/eumdc#Incident> .
+<http://www.example.org/eumdc#reportedBy> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.example.org/eumdc#Manufacturer> .
+<http://www.example.org/eumdc#reportedBy> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates an incident to the manufacturer or entity that reported it."@en .
+<http://www.example.org/eumdc#reportedBy> <http://www.w3.org/2000/01/rdf-schema#label> "reported by"@en .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Data properties
+# #
+# #################################################################
+# 
+# 
+# http://www.example.org/eumdc#actionDate
+<http://www.example.org/eumdc#actionDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/eumdc#actionDate> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/eumdc#CorrectiveAction> .
+<http://www.example.org/eumdc#actionDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#date> .
+<http://www.example.org/eumdc#actionDate> <http://www.w3.org/2000/01/rdf-schema#comment> "Date when the corrective action was initiated."@en .
+<http://www.example.org/eumdc#actionDate> <http://www.w3.org/2000/01/rdf-schema#label> "action date"@en .
+# 
+# http://www.example.org/eumdc#authorizationNumber
+<http://www.example.org/eumdc#authorizationNumber> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/eumdc#authorizationNumber> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/eumdc#Manufacturer> .
+<http://www.example.org/eumdc#authorizationNumber> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/eumdc#authorizationNumber> <http://www.w3.org/2000/01/rdf-schema#comment> "Regulatory authorization number issued by the competent authority."@en .
+<http://www.example.org/eumdc#authorizationNumber> <http://www.w3.org/2000/01/rdf-schema#label> "authorization number"@en .
+# 
+# http://www.example.org/eumdc#contactEmail
+<http://www.example.org/eumdc#contactEmail> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/eumdc#contactEmail> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/eumdc#Manufacturer> .
+<http://www.example.org/eumdc#contactEmail> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/eumdc#contactEmail> <http://www.w3.org/2000/01/rdf-schema#comment> "Regulatory contact email address of the manufacturer."@en .
+<http://www.example.org/eumdc#contactEmail> <http://www.w3.org/2000/01/rdf-schema#label> "contact email"@en .
+# 
+# http://www.example.org/eumdc#country
+<http://www.example.org/eumdc#country> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/eumdc#country> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/eumdc#Manufacturer> .
+<http://www.example.org/eumdc#country> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/eumdc#country> <http://www.w3.org/2000/01/rdf-schema#comment> "Country where the manufacturer is registered."@en .
+<http://www.example.org/eumdc#country> <http://www.w3.org/2000/01/rdf-schema#label> "country"@en .
+# 
+# http://www.example.org/eumdc#deviceId
+<http://www.example.org/eumdc#deviceId> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/eumdc#deviceId> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/eumdc#Device> .
+<http://www.example.org/eumdc#deviceId> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/eumdc#deviceId> <http://www.w3.org/2000/01/rdf-schema#comment> "Unique identifier for the device in the EUMDC catalogue."@en .
+<http://www.example.org/eumdc#deviceId> <http://www.w3.org/2000/01/rdf-schema#label> "device ID"@en .
+# 
+# http://www.example.org/eumdc#deviceName
+<http://www.example.org/eumdc#deviceName> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/eumdc#deviceName> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/eumdc#Device> .
+<http://www.example.org/eumdc#deviceName> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/eumdc#deviceName> <http://www.w3.org/2000/01/rdf-schema#comment> "Commercial name of the device."@en .
+<http://www.example.org/eumdc#deviceName> <http://www.w3.org/2000/01/rdf-schema#label> "device name"@en .
+# 
+# http://www.example.org/eumdc#eudamedFscaRef
+<http://www.example.org/eumdc#eudamedFscaRef> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/eumdc#eudamedFscaRef> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/eumdc#CorrectiveAction> .
+<http://www.example.org/eumdc#eudamedFscaRef> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/eumdc#eudamedFscaRef> <http://www.w3.org/2000/01/rdf-schema#comment> "Unique reference number assigned to the FSCA in EUDAMED."@en .
+<http://www.example.org/eumdc#eudamedFscaRef> <http://www.w3.org/2000/01/rdf-schema#label> "EUDAMED FSCA reference"@en .
+# 
+# http://www.example.org/eumdc#eudamedIncidentRef
+<http://www.example.org/eumdc#eudamedIncidentRef> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/eumdc#eudamedIncidentRef> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/eumdc#Incident> .
+<http://www.example.org/eumdc#eudamedIncidentRef> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/eumdc#eudamedIncidentRef> <http://www.w3.org/2000/01/rdf-schema#comment> "Unique reference number assigned to the incident in EUDAMED."@en .
+<http://www.example.org/eumdc#eudamedIncidentRef> <http://www.w3.org/2000/01/rdf-schema#label> "EUDAMED incident reference"@en .
+# 
+# http://www.example.org/eumdc#eudamedSrn
+<http://www.example.org/eumdc#eudamedSrn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/eumdc#eudamedSrn> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/eumdc#Manufacturer> .
+<http://www.example.org/eumdc#eudamedSrn> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/eumdc#eudamedSrn> <http://www.w3.org/2000/01/rdf-schema#comment> "Single Registration Number assigned to the manufacturer in EUDAMED."@en .
+<http://www.example.org/eumdc#eudamedSrn> <http://www.w3.org/2000/01/rdf-schema#label> "EUDAMED SRN"@en .
+# 
+# http://www.example.org/eumdc#fscaStatus
+<http://www.example.org/eumdc#fscaStatus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/eumdc#fscaStatus> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/eumdc#CorrectiveAction> .
+<http://www.example.org/eumdc#fscaStatus> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/eumdc#fscaStatus> <http://www.w3.org/2000/01/rdf-schema#comment> "Current status of the corrective action: Open or Closed."@en .
+<http://www.example.org/eumdc#fscaStatus> <http://www.w3.org/2000/01/rdf-schema#label> "FSCA status"@en .
+# 
+# http://www.example.org/eumdc#imdrfCode
+<http://www.example.org/eumdc#imdrfCode> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/eumdc#imdrfCode> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/eumdc#Risk> .
+<http://www.example.org/eumdc#imdrfCode> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/eumdc#imdrfCode> <http://www.w3.org/2000/01/rdf-schema#comment> "Code assigned to the risk according to IMDRF nomenclature."@en .
+<http://www.example.org/eumdc#imdrfCode> <http://www.w3.org/2000/01/rdf-schema#label> "IMDRF code"@en .
+# 
+# http://www.example.org/eumdc#incidentDate
+<http://www.example.org/eumdc#incidentDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/eumdc#incidentDate> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/eumdc#Incident> .
+<http://www.example.org/eumdc#incidentDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#date> .
+<http://www.example.org/eumdc#incidentDate> <http://www.w3.org/2000/01/rdf-schema#comment> "Date when the incident event occurred."@en .
+<http://www.example.org/eumdc#incidentDate> <http://www.w3.org/2000/01/rdf-schema#label> "incident date"@en .
+# 
+# http://www.example.org/eumdc#intendedPurpose
+<http://www.example.org/eumdc#intendedPurpose> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/eumdc#intendedPurpose> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/eumdc#Device> .
+<http://www.example.org/eumdc#intendedPurpose> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/eumdc#intendedPurpose> <http://www.w3.org/2000/01/rdf-schema#comment> "The intended medical purpose of the device as stated by the manufacturer."@en .
+<http://www.example.org/eumdc#intendedPurpose> <http://www.w3.org/2000/01/rdf-schema#label> "intended purpose"@en .
+# 
+# http://www.example.org/eumdc#isActive
+<http://www.example.org/eumdc#isActive> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/eumdc#isActive> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/eumdc#Device> .
+<http://www.example.org/eumdc#isActive> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.example.org/eumdc#isActive> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates whether the device relies on an energy source other than gravity or the human body."@en .
+<http://www.example.org/eumdc#isActive> <http://www.w3.org/2000/01/rdf-schema#label> "is active"@en .
+# 
+# http://www.example.org/eumdc#isImplantable
+<http://www.example.org/eumdc#isImplantable> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/eumdc#isImplantable> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/eumdc#Device> .
+<http://www.example.org/eumdc#isImplantable> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.example.org/eumdc#isImplantable> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates whether the device is intended for implantation."@en .
+<http://www.example.org/eumdc#isImplantable> <http://www.w3.org/2000/01/rdf-schema#label> "is implantable"@en .
+# 
+# http://www.example.org/eumdc#isIvd
+<http://www.example.org/eumdc#isIvd> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/eumdc#isIvd> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/eumdc#Device> .
+<http://www.example.org/eumdc#isIvd> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.example.org/eumdc#isIvd> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates whether the device is an in-vitro diagnostic device."@en .
+<http://www.example.org/eumdc#isIvd> <http://www.w3.org/2000/01/rdf-schema#label> "is IVD"@en .
+# 
+# http://www.example.org/eumdc#isReusable
+<http://www.example.org/eumdc#isReusable> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/eumdc#isReusable> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/eumdc#Device> .
+<http://www.example.org/eumdc#isReusable> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.example.org/eumdc#isReusable> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates whether the device is designed for reuse after reprocessing."@en .
+<http://www.example.org/eumdc#isReusable> <http://www.w3.org/2000/01/rdf-schema#label> "is reusable"@en .
+# 
+# http://www.example.org/eumdc#manufacturerName
+<http://www.example.org/eumdc#manufacturerName> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/eumdc#manufacturerName> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/eumdc#Manufacturer> .
+<http://www.example.org/eumdc#manufacturerName> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/eumdc#manufacturerName> <http://www.w3.org/2000/01/rdf-schema#comment> "Legal name of the manufacturer."@en .
+<http://www.example.org/eumdc#manufacturerName> <http://www.w3.org/2000/01/rdf-schema#label> "manufacturer name"@en .
+# 
+# http://www.example.org/eumdc#outcome
+<http://www.example.org/eumdc#outcome> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/eumdc#outcome> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/eumdc#Incident> .
+<http://www.example.org/eumdc#outcome> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/eumdc#outcome> <http://www.w3.org/2000/01/rdf-schema#comment> "Clinical outcome or consequence of the incident."@en .
+<http://www.example.org/eumdc#outcome> <http://www.w3.org/2000/01/rdf-schema#label> "outcome"@en .
+# 
+# http://www.example.org/eumdc#probability
+<http://www.example.org/eumdc#probability> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/eumdc#probability> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/eumdc#Risk> .
+<http://www.example.org/eumdc#probability> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/eumdc#probability> <http://www.w3.org/2000/01/rdf-schema#comment> "Probability of occurrence of the risk: Low, Medium or High."@en .
+<http://www.example.org/eumdc#probability> <http://www.w3.org/2000/01/rdf-schema#label> "probability"@en .
+# 
+# http://www.example.org/eumdc#regulatoryFramework
+<http://www.example.org/eumdc#regulatoryFramework> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/eumdc#regulatoryFramework> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/eumdc#Device> .
+<http://www.example.org/eumdc#regulatoryFramework> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/eumdc#regulatoryFramework> <http://www.w3.org/2000/01/rdf-schema#comment> "The EU regulatory framework applicable to the device (MDR or IVDR)."@en .
+<http://www.example.org/eumdc#regulatoryFramework> <http://www.w3.org/2000/01/rdf-schema#label> "regulatory framework"@en .
+# 
+# http://www.example.org/eumdc#riskName
+<http://www.example.org/eumdc#riskName> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/eumdc#riskName> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/eumdc#Risk> .
+<http://www.example.org/eumdc#riskName> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/eumdc#riskName> <http://www.w3.org/2000/01/rdf-schema#comment> "Descriptive name of the identified risk."@en .
+<http://www.example.org/eumdc#riskName> <http://www.w3.org/2000/01/rdf-schema#label> "risk name"@en .
+# 
+# http://www.example.org/eumdc#severity
+<http://www.example.org/eumdc#severity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/eumdc#severity> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/eumdc#Risk> .
+<http://www.example.org/eumdc#severity> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/eumdc#severity> <http://www.w3.org/2000/01/rdf-schema#comment> "Severity level of the risk: Critical, Serious or Moderate."@en .
+<http://www.example.org/eumdc#severity> <http://www.w3.org/2000/01/rdf-schema#label> "severity"@en .
+# 
+# http://www.example.org/eumdc#udiDi
+<http://www.example.org/eumdc#udiDi> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/eumdc#udiDi> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/eumdc#Device> .
+<http://www.example.org/eumdc#udiDi> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/eumdc#udiDi> <http://www.w3.org/2000/01/rdf-schema#comment> "Unique Device Identification - Device Identifier as per EU UDI system."@en .
+<http://www.example.org/eumdc#udiDi> <http://www.w3.org/2000/01/rdf-schema#label> "UDI-DI"@en .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Classes
+# #
+# #################################################################
+# 
+# 
+# http://www.example.org/eumdc#ActiveDevice
+<http://www.example.org/eumdc#ActiveDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#ActiveDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#Device> .
+<http://www.example.org/eumdc#ActiveDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "A medical device relying on a source of electrical energy or any source of power other than that directly generated by the human body or gravity."@en .
+<http://www.example.org/eumdc#ActiveDevice> <http://www.w3.org/2000/01/rdf-schema#label> "Active Device"@en .
+# 
+# http://www.example.org/eumdc#ActiveImplant
+<http://www.example.org/eumdc#ActiveImplant> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#ActiveImplant> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#Device> .
+<http://www.example.org/eumdc#ActiveImplant> <http://www.w3.org/2000/01/rdf-schema#comment> "An active medical device that is intended to be implanted, such as pacemakers or cochlear implants."@en .
+<http://www.example.org/eumdc#ActiveImplant> <http://www.w3.org/2000/01/rdf-schema#label> "Active Implant"@en .
+# 
+# http://www.example.org/eumdc#ClassA
+<http://www.example.org/eumdc#ClassA> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#ClassA> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#IVDRRiskClass> .
+<http://www.example.org/eumdc#ClassA> <http://www.w3.org/2000/01/rdf-schema#comment> "Lowest risk class under IVDR for general laboratory IVDs."@en .
+<http://www.example.org/eumdc#ClassA> <http://www.w3.org/2000/01/rdf-schema#label> "Class A"@en .
+# 
+# http://www.example.org/eumdc#ClassB
+<http://www.example.org/eumdc#ClassB> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#ClassB> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#IVDRRiskClass> .
+<http://www.example.org/eumdc#ClassB> <http://www.w3.org/2000/01/rdf-schema#comment> "Low-medium risk class under IVDR for self-testing or near-patient testing IVDs."@en .
+<http://www.example.org/eumdc#ClassB> <http://www.w3.org/2000/01/rdf-schema#label> "Class B"@en .
+# 
+# http://www.example.org/eumdc#ClassC
+<http://www.example.org/eumdc#ClassC> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#ClassC> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#IVDRRiskClass> .
+<http://www.example.org/eumdc#ClassC> <http://www.w3.org/2000/01/rdf-schema#comment> "High risk class under IVDR for IVDs used in screening or diagnosis of serious conditions."@en .
+<http://www.example.org/eumdc#ClassC> <http://www.w3.org/2000/01/rdf-schema#label> "Class C"@en .
+# 
+# http://www.example.org/eumdc#ClassD
+<http://www.example.org/eumdc#ClassD> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#ClassD> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#IVDRRiskClass> .
+<http://www.example.org/eumdc#ClassD> <http://www.w3.org/2000/01/rdf-schema#comment> "Highest risk class under IVDR for IVDs detecting life-threatening transmissible agents or blood grouping."@en .
+<http://www.example.org/eumdc#ClassD> <http://www.w3.org/2000/01/rdf-schema#label> "Class D"@en .
+# 
+# http://www.example.org/eumdc#ClassI
+<http://www.example.org/eumdc#ClassI> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#ClassI> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#MDRRiskClass> .
+<http://www.example.org/eumdc#ClassI> <http://www.w3.org/2000/01/rdf-schema#comment> "Lowest risk class under MDR for non-invasive devices or devices with minimal risk."@en .
+<http://www.example.org/eumdc#ClassI> <http://www.w3.org/2000/01/rdf-schema#label> "Class I"@en .
+# 
+# http://www.example.org/eumdc#ClassIII
+<http://www.example.org/eumdc#ClassIII> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#ClassIII> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#MDRRiskClass> .
+<http://www.example.org/eumdc#ClassIII> <http://www.w3.org/2000/01/rdf-schema#comment> "Highest risk class under MDR for devices in direct contact with the heart, central circulatory or nervous system."@en .
+<http://www.example.org/eumdc#ClassIII> <http://www.w3.org/2000/01/rdf-schema#label> "Class III"@en .
+# 
+# http://www.example.org/eumdc#ClassIIa
+<http://www.example.org/eumdc#ClassIIa> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#ClassIIa> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#MDRRiskClass> .
+<http://www.example.org/eumdc#ClassIIa> <http://www.w3.org/2000/01/rdf-schema#comment> "Medium-low risk class under MDR for short-term invasive or active therapeutic devices."@en .
+<http://www.example.org/eumdc#ClassIIa> <http://www.w3.org/2000/01/rdf-schema#label> "Class IIa"@en .
+# 
+# http://www.example.org/eumdc#ClassIIb
+<http://www.example.org/eumdc#ClassIIb> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#ClassIIb> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#MDRRiskClass> .
+<http://www.example.org/eumdc#ClassIIb> <http://www.w3.org/2000/01/rdf-schema#comment> "Medium-high risk class under MDR for long-term implantable or active therapeutic devices."@en .
+<http://www.example.org/eumdc#ClassIIb> <http://www.w3.org/2000/01/rdf-schema#label> "Class IIb"@en .
+# 
+# http://www.example.org/eumdc#ContaminationRisk
+<http://www.example.org/eumdc#ContaminationRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#ContaminationRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#Risk> .
+<http://www.example.org/eumdc#ContaminationRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk from reagent or device contamination leading to systematic errors."@en .
+<http://www.example.org/eumdc#ContaminationRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Contamination Risk"@en .
+# 
+# http://www.example.org/eumdc#CorrectiveAction
+<http://www.example.org/eumdc#CorrectiveAction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#CorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/2002/07/owl#Thing> .
+<http://www.example.org/eumdc#CorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#comment> "A field safety corrective action (FSCA) taken by a manufacturer to address a device safety issue."@en .
+<http://www.example.org/eumdc#CorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#label> "Corrective Action"@en .
+# 
+# http://www.example.org/eumdc#CriticalIVDIncident
+<http://www.example.org/eumdc#CriticalIVDIncident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#CriticalIVDIncident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#Incident> .
+<http://www.example.org/eumdc#CriticalIVDIncident> <http://www.w3.org/2000/01/rdf-schema#comment> "Inferred class for incidents involving IVD devices with critical severity risks. Populated by SWRL Rule 3."@en .
+<http://www.example.org/eumdc#CriticalIVDIncident> <http://www.w3.org/2000/01/rdf-schema#label> "Critical IVD Incident"@en .
+# 
+# http://www.example.org/eumdc#CybersecurityRisk
+<http://www.example.org/eumdc#CybersecurityRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#CybersecurityRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#Risk> .
+<http://www.example.org/eumdc#CybersecurityRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk from exploitable software vulnerabilities enabling unauthorized access to the device."@en .
+<http://www.example.org/eumdc#CybersecurityRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Cybersecurity Risk"@en .
+# 
+# http://www.example.org/eumdc#Device
+<http://www.example.org/eumdc#Device> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#Device> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/2002/07/owl#Thing> .
+<http://www.example.org/eumdc#Device> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid1 .
+_:genid1 <http://www.w3.org/2002/07/owl#cardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid1 <http://www.w3.org/2002/07/owl#onProperty> <http://www.example.org/eumdc#manufacturedBy> .
+_:genid1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.example.org/eumdc#Device> <http://www.w3.org/2000/01/rdf-schema#comment> "A medical device or in-vitro diagnostic device registered under EU MDR or IVDR regulations."@en .
+<http://www.example.org/eumdc#Device> <http://www.w3.org/2000/01/rdf-schema#label> "Device"@en .
+# 
+# http://www.example.org/eumdc#DeviceFailure
+<http://www.example.org/eumdc#DeviceFailure> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#DeviceFailure> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#RiskCategory> .
+<http://www.example.org/eumdc#DeviceFailure> <http://www.w3.org/2000/01/rdf-schema#comment> "Category for risks related to the failure of device components or systems."@en .
+<http://www.example.org/eumdc#DeviceFailure> <http://www.w3.org/2000/01/rdf-schema#label> "Device Failure"@en .
+# 
+# http://www.example.org/eumdc#DevicePerformance
+<http://www.example.org/eumdc#DevicePerformance> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#DevicePerformance> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#RiskCategory> .
+<http://www.example.org/eumdc#DevicePerformance> <http://www.w3.org/2000/01/rdf-schema#comment> "Category for risks affecting the intended performance of the device without direct patient harm."@en .
+<http://www.example.org/eumdc#DevicePerformance> <http://www.w3.org/2000/01/rdf-schema#label> "Device Performance"@en .
+# 
+# http://www.example.org/eumdc#DeviceSafety
+<http://www.example.org/eumdc#DeviceSafety> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#DeviceSafety> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#RiskCategory> .
+<http://www.example.org/eumdc#DeviceSafety> <http://www.w3.org/2000/01/rdf-schema#comment> "Category for risks related to device cybersecurity and unauthorized access."@en .
+<http://www.example.org/eumdc#DeviceSafety> <http://www.w3.org/2000/01/rdf-schema#label> "Device Safety"@en .
+# 
+# http://www.example.org/eumdc#DiagnosticErrorCategory
+<http://www.example.org/eumdc#DiagnosticErrorCategory> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#DiagnosticErrorCategory> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#RiskCategory> .
+<http://www.example.org/eumdc#DiagnosticErrorCategory> <http://www.w3.org/2000/01/rdf-schema#comment> "Category for risks associated with incorrect diagnostic results from IVD devices."@en .
+<http://www.example.org/eumdc#DiagnosticErrorCategory> <http://www.w3.org/2000/01/rdf-schema#label> "Diagnostic Error"@en .
+# 
+# http://www.example.org/eumdc#DiagnosticRisk
+<http://www.example.org/eumdc#DiagnosticRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#DiagnosticRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#Risk> .
+<http://www.example.org/eumdc#DiagnosticRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk of diagnostic error including false positive and false negative results in IVD devices."@en .
+<http://www.example.org/eumdc#DiagnosticRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Diagnostic Risk"@en .
+# 
+# http://www.example.org/eumdc#HighRiskImplantable
+<http://www.example.org/eumdc#HighRiskImplantable> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#HighRiskImplantable> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#Device> .
+<http://www.example.org/eumdc#HighRiskImplantable> <http://www.w3.org/2000/01/rdf-schema#comment> "Inferred class for implantable devices classified under an MDR risk class. Populated by SWRL Rule 1."@en .
+<http://www.example.org/eumdc#HighRiskImplantable> <http://www.w3.org/2000/01/rdf-schema#label> "High Risk Implantable"@en .
+# 
+# http://www.example.org/eumdc#IVDRRiskClass
+<http://www.example.org/eumdc#IVDRRiskClass> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#IVDRRiskClass> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#RiskClass> .
+<http://www.example.org/eumdc#IVDRRiskClass> <http://www.w3.org/2002/07/owl#disjointWith> <http://www.example.org/eumdc#MDRRiskClass> .
+<http://www.example.org/eumdc#IVDRRiskClass> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk classification for in-vitro diagnostic devices under Regulation IVDR (EU 2017/746): Class A, B, C, D."@en .
+<http://www.example.org/eumdc#IVDRRiskClass> <http://www.w3.org/2000/01/rdf-schema#label> "IVDR Risk Class"@en .
+# 
+# http://www.example.org/eumdc#ImplantableActiveDevice
+<http://www.example.org/eumdc#ImplantableActiveDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#ImplantableActiveDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#Device> .
+<http://www.example.org/eumdc#ImplantableActiveDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "An active device intended to be implanted in the human body, combining both implantable and active characteristics."@en .
+<http://www.example.org/eumdc#ImplantableActiveDevice> <http://www.w3.org/2000/01/rdf-schema#label> "Implantable Active Device"@en .
+# 
+# http://www.example.org/eumdc#ImplantableDevice
+<http://www.example.org/eumdc#ImplantableDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#ImplantableDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#Device> .
+<http://www.example.org/eumdc#ImplantableDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "A non-active device intended to be totally or partially introduced into the human body by surgical intervention and to remain after the procedure."@en .
+<http://www.example.org/eumdc#ImplantableDevice> <http://www.w3.org/2000/01/rdf-schema#label> "Implantable Device"@en .
+# 
+# http://www.example.org/eumdc#InSituCorrection
+<http://www.example.org/eumdc#InSituCorrection> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#InSituCorrection> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#CorrectiveAction> .
+<http://www.example.org/eumdc#InSituCorrection> <http://www.w3.org/2000/01/rdf-schema#comment> "A corrective action applied to devices in the field without removal, such as software updates or protocol changes."@en .
+<http://www.example.org/eumdc#InSituCorrection> <http://www.w3.org/2000/01/rdf-schema#label> "In-Situ Correction"@en .
+# 
+# http://www.example.org/eumdc#InVitroDiagnosticDevice
+<http://www.example.org/eumdc#InVitroDiagnosticDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#InVitroDiagnosticDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#Device> .
+<http://www.example.org/eumdc#InVitroDiagnosticDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "A medical device intended for the in-vitro examination of specimens derived from the human body, regulated under IVDR (EU 2017/746)."@en .
+<http://www.example.org/eumdc#InVitroDiagnosticDevice> <http://www.w3.org/2000/01/rdf-schema#label> "In Vitro Diagnostic Device"@en .
+# 
+# http://www.example.org/eumdc#Incident
+<http://www.example.org/eumdc#Incident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#Incident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/2002/07/owl#Thing> .
+<http://www.example.org/eumdc#Incident> <http://www.w3.org/2000/01/rdf-schema#comment> "A reported incident associated with the use of a medical device, notified to competent authorities."@en .
+<http://www.example.org/eumdc#Incident> <http://www.w3.org/2000/01/rdf-schema#label> "Incident"@en .
+# 
+# http://www.example.org/eumdc#InfectionRisk
+<http://www.example.org/eumdc#InfectionRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#InfectionRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#Risk> .
+<http://www.example.org/eumdc#InfectionRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk of device-related infection including biofilm formation and surgical site infection."@en .
+<http://www.example.org/eumdc#InfectionRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Infection Risk"@en .
+# 
+# http://www.example.org/eumdc#InjuryRisk
+<http://www.example.org/eumdc#InjuryRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#InjuryRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#Risk> .
+<http://www.example.org/eumdc#InjuryRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk of direct patient injury such as thrombosis, hemolysis or adverse tissue reaction."@en .
+<http://www.example.org/eumdc#InjuryRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Injury Risk"@en .
+# 
+# http://www.example.org/eumdc#InterferenceRisk
+<http://www.example.org/eumdc#InterferenceRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#InterferenceRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#Risk> .
+<http://www.example.org/eumdc#InterferenceRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk from electromagnetic interference or MRI artifact affecting device performance."@en .
+<http://www.example.org/eumdc#InterferenceRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Interference Risk"@en .
+# 
+# http://www.example.org/eumdc#MDRRiskClass
+<http://www.example.org/eumdc#MDRRiskClass> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#MDRRiskClass> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#RiskClass> .
+<http://www.example.org/eumdc#MDRRiskClass> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk classification for medical devices under Regulation MDR (EU 2017/745): Class I, IIa, IIb, III."@en .
+<http://www.example.org/eumdc#MDRRiskClass> <http://www.w3.org/2000/01/rdf-schema#label> "MDR Risk Class"@en .
+# 
+# http://www.example.org/eumdc#MalfunctionRisk
+<http://www.example.org/eumdc#MalfunctionRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#MalfunctionRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#Risk> .
+<http://www.example.org/eumdc#MalfunctionRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk arising from device malfunction such as electrical, mechanical or software failure."@en .
+<http://www.example.org/eumdc#MalfunctionRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Malfunction Risk"@en .
+# 
+# http://www.example.org/eumdc#Manufacturer
+<http://www.example.org/eumdc#Manufacturer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#Manufacturer> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/2002/07/owl#Thing> .
+<http://www.example.org/eumdc#Manufacturer> <http://www.w3.org/2000/01/rdf-schema#comment> "A legal or natural person who manufactures or fully refurbishes a medical device, registered with a European competent authority."@en .
+<http://www.example.org/eumdc#Manufacturer> <http://www.w3.org/2000/01/rdf-schema#label> "Manufacturer"@en .
+# 
+# http://www.example.org/eumdc#MaterialRisk
+<http://www.example.org/eumdc#MaterialRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#MaterialRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#Risk> .
+<http://www.example.org/eumdc#MaterialRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk related to material degradation such as wear debris causing adverse tissue reactions."@en .
+<http://www.example.org/eumdc#MaterialRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Material Risk"@en .
+# 
+# http://www.example.org/eumdc#NearMissIncident
+<http://www.example.org/eumdc#NearMissIncident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#NearMissIncident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#Incident> .
+<http://www.example.org/eumdc#NearMissIncident> <http://www.w3.org/2002/07/owl#disjointWith> <http://www.example.org/eumdc#SeriousIncident> .
+<http://www.example.org/eumdc#NearMissIncident> <http://www.w3.org/2000/01/rdf-schema#comment> "An incident that could have led to serious injury but did not result in actual patient harm."@en .
+<http://www.example.org/eumdc#NearMissIncident> <http://www.w3.org/2000/01/rdf-schema#label> "Near-Miss Incident"@en .
+# 
+# http://www.example.org/eumdc#PatientHarm
+<http://www.example.org/eumdc#PatientHarm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#PatientHarm> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#RiskCategory> .
+<http://www.example.org/eumdc#PatientHarm> <http://www.w3.org/2000/01/rdf-schema#comment> "Category for risks that directly cause injury or adverse effects to patients."@en .
+<http://www.example.org/eumdc#PatientHarm> <http://www.w3.org/2000/01/rdf-schema#label> "Patient Harm"@en .
+# 
+# http://www.example.org/eumdc#ProductQuality
+<http://www.example.org/eumdc#ProductQuality> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#ProductQuality> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#RiskCategory> .
+<http://www.example.org/eumdc#ProductQuality> <http://www.w3.org/2000/01/rdf-schema#comment> "Category for risks related to manufacturing quality issues such as contamination."@en .
+<http://www.example.org/eumdc#ProductQuality> <http://www.w3.org/2000/01/rdf-schema#label> "Product Quality"@en .
+# 
+# http://www.example.org/eumdc#RadiationRisk
+<http://www.example.org/eumdc#RadiationRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#RadiationRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#Risk> .
+<http://www.example.org/eumdc#RadiationRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk of unintended ionising radiation exposure exceeding therapeutic dose."@en .
+<http://www.example.org/eumdc#RadiationRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Radiation Risk"@en .
+# 
+# http://www.example.org/eumdc#Recall
+<http://www.example.org/eumdc#Recall> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#Recall> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#CorrectiveAction> .
+<http://www.example.org/eumdc#Recall> <http://www.w3.org/2000/01/rdf-schema#comment> "A corrective action requiring the return or replacement of affected devices from the field."@en .
+<http://www.example.org/eumdc#Recall> <http://www.w3.org/2000/01/rdf-schema#label> "Recall"@en .
+# 
+# http://www.example.org/eumdc#Risk
+<http://www.example.org/eumdc#Risk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#Risk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/2002/07/owl#Thing> .
+<http://www.example.org/eumdc#Risk> <http://www.w3.org/2000/01/rdf-schema#comment> "An identified risk associated with the use of a medical device, classified according to IMDRF nomenclature."@en .
+<http://www.example.org/eumdc#Risk> <http://www.w3.org/2000/01/rdf-schema#label> "Risk"@en .
+# 
+# http://www.example.org/eumdc#RiskCategory
+<http://www.example.org/eumdc#RiskCategory> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#RiskCategory> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/2002/07/owl#Thing> .
+<http://www.example.org/eumdc#RiskCategory> <http://www.w3.org/2000/01/rdf-schema#comment> "A broad classification category for device-related risks."@en .
+<http://www.example.org/eumdc#RiskCategory> <http://www.w3.org/2000/01/rdf-schema#label> "Risk Category"@en .
+# 
+# http://www.example.org/eumdc#RiskClass
+<http://www.example.org/eumdc#RiskClass> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#RiskClass> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/2002/07/owl#Thing> .
+<http://www.example.org/eumdc#RiskClass> <http://www.w3.org/2000/01/rdf-schema#comment> "A regulatory risk classification assigned to a medical device under MDR or IVDR frameworks."@en .
+<http://www.example.org/eumdc#RiskClass> <http://www.w3.org/2000/01/rdf-schema#label> "Risk Class"@en .
+# 
+# http://www.example.org/eumdc#SafetyAlert
+<http://www.example.org/eumdc#SafetyAlert> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#SafetyAlert> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#CorrectiveAction> .
+<http://www.example.org/eumdc#SafetyAlert> <http://www.w3.org/2000/01/rdf-schema#comment> "A field safety notice informing users of risks and recommended actions without device removal."@en .
+<http://www.example.org/eumdc#SafetyAlert> <http://www.w3.org/2000/01/rdf-schema#label> "Safety Alert"@en .
+# 
+# http://www.example.org/eumdc#SelfTestDevice
+<http://www.example.org/eumdc#SelfTestDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#SelfTestDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#Device> .
+<http://www.example.org/eumdc#SelfTestDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "An in-vitro diagnostic device intended by the manufacturer to be used by lay persons in a home environment."@en .
+<http://www.example.org/eumdc#SelfTestDevice> <http://www.w3.org/2000/01/rdf-schema#label> "Self-Test Device"@en .
+# 
+# http://www.example.org/eumdc#SeriousIncident
+<http://www.example.org/eumdc#SeriousIncident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#SeriousIncident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#Incident> .
+<http://www.example.org/eumdc#SeriousIncident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2 .
+_:genid2 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.example.org/eumdc#Device> .
+_:genid2 <http://www.w3.org/2002/07/owl#onProperty> <http://www.example.org/eumdc#involvesDevice> .
+_:genid2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.example.org/eumdc#SeriousIncident> <http://www.w3.org/2000/01/rdf-schema#comment> "An incident that directly or indirectly led to death, serious deterioration of health, or public health threat."@en .
+<http://www.example.org/eumdc#SeriousIncident> <http://www.w3.org/2000/01/rdf-schema#label> "Serious Incident"@en .
+# 
+# http://www.example.org/eumdc#SingleUseDevice
+<http://www.example.org/eumdc#SingleUseDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#SingleUseDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#Device> .
+<http://www.example.org/eumdc#SingleUseDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "A medical device intended to be used on an individual patient during a single procedure and then discarded."@en .
+<http://www.example.org/eumdc#SingleUseDevice> <http://www.w3.org/2000/01/rdf-schema#label> "Single Use Device"@en .
+# 
+# http://www.example.org/eumdc#SoftwareRisk
+<http://www.example.org/eumdc#SoftwareRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#SoftwareRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#Risk> .
+<http://www.example.org/eumdc#SoftwareRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk arising from software malfunction causing incorrect dosing, alarming or therapy delivery."@en .
+<http://www.example.org/eumdc#SoftwareRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Software Risk"@en .
+# 
+# http://www.example.org/eumdc#UserNotice
+<http://www.example.org/eumdc#UserNotice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/eumdc#UserNotice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/eumdc#CorrectiveAction> .
+<http://www.example.org/eumdc#UserNotice> <http://www.w3.org/2000/01/rdf-schema#comment> "A communication to users providing updated instructions for use or safety recommendations."@en .
+<http://www.example.org/eumdc#UserNotice> <http://www.w3.org/2000/01/rdf-schema#label> "User Notice"@en .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Individuals
+# #
+# #################################################################
+# 
+# 
+# http://dbpedia.org/resource/Medtronic
+<http://dbpedia.org/resource/Medtronic> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://dbpedia.org/resource/Medtronic> <http://www.w3.org/2002/07/owl#sameAs> <http://www.example.org/eumdc#MAN-001> .
+# 
+# http://www.example.org/eumdc#MAN-001
+# 
+# http://dbpedia.org/resource/Siemens_Healthineers
+<http://dbpedia.org/resource/Siemens_Healthineers> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://dbpedia.org/resource/Siemens_Healthineers> <http://www.w3.org/2002/07/owl#sameAs> <http://www.example.org/eumdc#MAN-003> .
+# 
+# http://www.example.org/eumdc#MAN-003
+# 
+# http://www.example.org/eumdc#DEV-001
+<http://www.example.org/eumdc#DEV-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/eumdc#DEV-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/eumdc#ImplantableActiveDevice> .
+<http://www.example.org/eumdc#DEV-001> <http://www.example.org/eumdc#hasRiskClass> <http://www.example.org/eumdc#RiskClassIII> .
+<http://www.example.org/eumdc#DEV-001> <http://www.example.org/eumdc#manufacturedBy> <http://www.example.org/eumdc#MAN-001> .
+<http://www.example.org/eumdc#DEV-001> <http://www.example.org/eumdc#deviceId> "DEV-001" .
+<http://www.example.org/eumdc#DEV-001> <http://www.example.org/eumdc#deviceName> "HeartMate 3 LVAD" .
+<http://www.example.org/eumdc#DEV-001> <http://www.example.org/eumdc#intendedPurpose> "Ventricular assist device for end-stage heart failure" .
+<http://www.example.org/eumdc#DEV-001> <http://www.example.org/eumdc#isActive> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.example.org/eumdc#DEV-001> <http://www.example.org/eumdc#isImplantable> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.example.org/eumdc#DEV-001> <http://www.example.org/eumdc#isIvd> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.example.org/eumdc#DEV-001> <http://www.example.org/eumdc#isReusable> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.example.org/eumdc#DEV-001> <http://www.example.org/eumdc#regulatoryFramework> "MDR" .
+<http://www.example.org/eumdc#DEV-001> <http://www.example.org/eumdc#udiDi> "(01)00380740009095" .
+<http://www.example.org/eumdc#DEV-001> <http://www.w3.org/2000/01/rdf-schema#comment> "Ventricular assist device for end-stage heart failure, manufactured by Medtronic."@en .
+<http://www.example.org/eumdc#DEV-001> <http://www.w3.org/2000/01/rdf-schema#label> "HeartMate 3 LVAD"@en .
+<http://www.example.org/eumdc#DEV-001> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://dbpedia.org/resource/Ventricular_assist_device> .
+# 
+# http://www.example.org/eumdc#DEV-016
+<http://www.example.org/eumdc#DEV-016> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/eumdc#DEV-016> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/eumdc#InVitroDiagnosticDevice> .
+<http://www.example.org/eumdc#DEV-016> <http://www.example.org/eumdc#deviceId> "DEV-016" .
+<http://www.example.org/eumdc#DEV-016> <http://www.example.org/eumdc#deviceName> "cobas e 801 Immunoassay Analyzer" .
+<http://www.example.org/eumdc#DEV-016> <http://www.example.org/eumdc#isActive> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.example.org/eumdc#DEV-016> <http://www.example.org/eumdc#isImplantable> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.example.org/eumdc#DEV-016> <http://www.example.org/eumdc#isIvd> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.example.org/eumdc#DEV-016> <http://www.example.org/eumdc#isReusable> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.example.org/eumdc#DEV-016> <http://www.example.org/eumdc#regulatoryFramework> "IVDR" .
+<http://www.example.org/eumdc#DEV-016> <http://www.w3.org/2000/01/rdf-schema#comment> "Automated immunoassay analyzer for clinical laboratory use, manufactured by Roche Diagnostics."@en .
+<http://www.example.org/eumdc#DEV-016> <http://www.w3.org/2000/01/rdf-schema#label> "cobas e 801 Immunoassay Analyzer"@en .
+# 
+# http://www.example.org/eumdc#FSCA-001
+<http://www.example.org/eumdc#FSCA-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/eumdc#FSCA-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/eumdc#SafetyAlert> .
+<http://www.example.org/eumdc#FSCA-001> <http://www.example.org/eumdc#addressesIncident> <http://www.example.org/eumdc#INC-001> .
+<http://www.example.org/eumdc#FSCA-001> <http://www.example.org/eumdc#actionDate> "2024-02-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://www.example.org/eumdc#FSCA-001> <http://www.example.org/eumdc#eudamedFscaRef> "EU-FSCA-2024-000001" .
+<http://www.example.org/eumdc#FSCA-001> <http://www.example.org/eumdc#fscaStatus> "Open" .
+<http://www.example.org/eumdc#FSCA-001> <http://www.w3.org/2000/01/rdf-schema#comment> "Safety alert issued to all implanting centres regarding anticoagulation protocol update for HeartMate 3 to reduce device thrombosis risk."@en .
+<http://www.example.org/eumdc#FSCA-001> <http://www.w3.org/2000/01/rdf-schema#label> "FSCA-001 - HeartMate 3 anticoagulation alert"@en .
+# 
+# http://www.example.org/eumdc#INC-001
+<http://www.example.org/eumdc#INC-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/eumdc#INC-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/eumdc#SeriousIncident> .
+<http://www.example.org/eumdc#INC-001> <http://www.example.org/eumdc#involvesDevice> <http://www.example.org/eumdc#DEV-001> .
+<http://www.example.org/eumdc#INC-001> <http://www.example.org/eumdc#involvesRisk> <http://www.example.org/eumdc#RSK-003> .
+<http://www.example.org/eumdc#INC-001> <http://www.example.org/eumdc#reportedBy> <http://www.example.org/eumdc#MAN-001> .
+<http://www.example.org/eumdc#INC-001> <http://www.example.org/eumdc#eudamedIncidentRef> "EU-INC-2024-000001" .
+<http://www.example.org/eumdc#INC-001> <http://www.example.org/eumdc#incidentDate> "2024-01-08"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://www.example.org/eumdc#INC-001> <http://www.example.org/eumdc#outcome> "Serious patient injury - embolic stroke" .
+<http://www.example.org/eumdc#INC-001> <http://www.w3.org/2000/01/rdf-schema#comment> "Patient implanted with HeartMate 3 LVAD developed ischemic stroke 6 months post-implant due to device thrombus."@en .
+<http://www.example.org/eumdc#INC-001> <http://www.w3.org/2000/01/rdf-schema#label> "INC-001 - HeartMate 3 thrombosis incident"@en .
+# 
+# http://www.example.org/eumdc#INC-011
+<http://www.example.org/eumdc#INC-011> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/eumdc#INC-011> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/eumdc#SeriousIncident> .
+<http://www.example.org/eumdc#INC-011> <http://www.example.org/eumdc#involvesDevice> <http://www.example.org/eumdc#DEV-016> .
+<http://www.example.org/eumdc#INC-011> <http://www.example.org/eumdc#involvesRisk> <http://www.example.org/eumdc#RSK-014> .
+<http://www.example.org/eumdc#INC-011> <http://www.example.org/eumdc#eudamedIncidentRef> "EU-INC-2024-000011" .
+<http://www.example.org/eumdc#INC-011> <http://www.example.org/eumdc#incidentDate> "2024-05-28"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://www.example.org/eumdc#INC-011> <http://www.example.org/eumdc#outcome> "Diagnostic error - false positive TSH results" .
+<http://www.example.org/eumdc#INC-011> <http://www.w3.org/2000/01/rdf-schema#comment> "cobas e 801 TSH assay reported false positive results in 12 euthyroid patients due to biotin interference."@en .
+<http://www.example.org/eumdc#INC-011> <http://www.w3.org/2000/01/rdf-schema#label> "INC-011 - cobas e 801 false positive TSH"@en .
+# 
+# http://www.example.org/eumdc#MAN-001
+<http://www.example.org/eumdc#MAN-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/eumdc#MAN-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/eumdc#Manufacturer> .
+<http://www.example.org/eumdc#MAN-001> <http://www.example.org/eumdc#authorizationNumber> "IE/2017/001234" .
+<http://www.example.org/eumdc#MAN-001> <http://www.example.org/eumdc#contactEmail> "regulatory@medtronic.com" .
+<http://www.example.org/eumdc#MAN-001> <http://www.example.org/eumdc#country> "Ireland" .
+<http://www.example.org/eumdc#MAN-001> <http://www.example.org/eumdc#eudamedSrn> "SRN-IE-MED-0001" .
+<http://www.example.org/eumdc#MAN-001> <http://www.example.org/eumdc#manufacturerName> "Medtronic plc" .
+<http://www.example.org/eumdc#MAN-001> <http://www.w3.org/2000/01/rdf-schema#comment> "Global medical device manufacturer headquartered in Ireland."@en .
+<http://www.example.org/eumdc#MAN-001> <http://www.w3.org/2000/01/rdf-schema#label> "Medtronic plc"@en .
+# 
+# http://www.example.org/eumdc#MAN-003
+<http://www.example.org/eumdc#MAN-003> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/eumdc#MAN-003> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/eumdc#Manufacturer> .
+<http://www.example.org/eumdc#MAN-003> <http://www.example.org/eumdc#authorizationNumber> "DE/2017/009012" .
+<http://www.example.org/eumdc#MAN-003> <http://www.example.org/eumdc#contactEmail> "regulatory@siemens-healthineers.com" .
+<http://www.example.org/eumdc#MAN-003> <http://www.example.org/eumdc#country> "Germany" .
+<http://www.example.org/eumdc#MAN-003> <http://www.example.org/eumdc#eudamedSrn> "SRN-DE-MED-0003" .
+<http://www.example.org/eumdc#MAN-003> <http://www.example.org/eumdc#manufacturerName> "Siemens Healthineers AG" .
+<http://www.example.org/eumdc#MAN-003> <http://www.w3.org/2000/01/rdf-schema#comment> "German manufacturer of medical imaging and laboratory diagnostics equipment."@en .
+<http://www.example.org/eumdc#MAN-003> <http://www.w3.org/2000/01/rdf-schema#label> "Siemens Healthineers AG"@en .
+# 
+# http://www.example.org/eumdc#PatientHarmInstance
+<http://www.example.org/eumdc#PatientHarmInstance> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/eumdc#PatientHarmInstance> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/eumdc#PatientHarm> .
+<http://www.example.org/eumdc#PatientHarmInstance> <http://www.w3.org/2000/01/rdf-schema#comment> "Instance of the Patient Harm risk category."@en .
+<http://www.example.org/eumdc#PatientHarmInstance> <http://www.w3.org/2000/01/rdf-schema#label> "Patient Harm"@en .
+# 
+# http://www.example.org/eumdc#RSK-003
+<http://www.example.org/eumdc#RSK-003> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/eumdc#RSK-003> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/eumdc#InjuryRisk> .
+<http://www.example.org/eumdc#RSK-003> <http://www.example.org/eumdc#belongsToCategory> <http://www.example.org/eumdc#PatientHarmInstance> .
+<http://www.example.org/eumdc#RSK-003> <http://www.example.org/eumdc#imdrfCode> "A0201" .
+<http://www.example.org/eumdc#RSK-003> <http://www.example.org/eumdc#probability> "Low" .
+<http://www.example.org/eumdc#RSK-003> <http://www.example.org/eumdc#riskName> "Device-related thrombosis" .
+<http://www.example.org/eumdc#RSK-003> <http://www.example.org/eumdc#severity> "Critical" .
+<http://www.example.org/eumdc#RSK-003> <http://www.w3.org/2000/01/rdf-schema#comment> "Thrombus formation on device surface causing embolic events."@en .
+<http://www.example.org/eumdc#RSK-003> <http://www.w3.org/2000/01/rdf-schema#label> "Thrombosis - device-related"@en .
+# 
+# http://www.example.org/eumdc#RSK-014
+<http://www.example.org/eumdc#RSK-014> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/eumdc#RSK-014> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/eumdc#DiagnosticRisk> .
+<http://www.example.org/eumdc#RSK-014> <http://www.example.org/eumdc#imdrfCode> "B0101" .
+<http://www.example.org/eumdc#RSK-014> <http://www.example.org/eumdc#probability> "Medium" .
+<http://www.example.org/eumdc#RSK-014> <http://www.example.org/eumdc#riskName> "False positive result" .
+<http://www.example.org/eumdc#RSK-014> <http://www.example.org/eumdc#severity> "Serious" .
+<http://www.example.org/eumdc#RSK-014> <http://www.w3.org/2000/01/rdf-schema#comment> "IVD test returns positive result in absence of target condition."@en .
+<http://www.example.org/eumdc#RSK-014> <http://www.w3.org/2000/01/rdf-schema#label> "False positive result"@en .
+# 
+# http://www.example.org/eumdc#RiskClassIII
+<http://www.example.org/eumdc#RiskClassIII> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/eumdc#RiskClassIII> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/eumdc#ClassIII> .
+<http://www.example.org/eumdc#RiskClassIII> <http://www.w3.org/2000/01/rdf-schema#comment> "Instance of the highest MDR risk classification."@en .
+<http://www.example.org/eumdc#RiskClassIII> <http://www.w3.org/2000/01/rdf-schema#label> "Risk Class III"@en .
+# 
+# urn:swrl:var#ca
+<urn:swrl:var#ca> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+# 
+# urn:swrl:var#d
+<urn:swrl:var#d> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+# 
+# urn:swrl:var#inc
+<urn:swrl:var#inc> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+# 
+# urn:swrl:var#m
+<urn:swrl:var#m> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+# 
+# urn:swrl:var#r
+<urn:swrl:var#r> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    General axioms
+# #
+# #################################################################
+# 
+# 
+_:genid3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDisjointClasses> .
+_:genid3 <http://www.w3.org/2002/07/owl#members> _:genid10 .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid9 .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid8 .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid7 .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid6 .
+_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid5 .
+_:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid4 .
+_:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.example.org/eumdc#SingleUseDevice> .
+_:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.example.org/eumdc#SelfTestDevice> .
+_:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.example.org/eumdc#InVitroDiagnosticDevice> .
+_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.example.org/eumdc#ImplantableDevice> .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.example.org/eumdc#ImplantableActiveDevice> .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.example.org/eumdc#ActiveImplant> .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.example.org/eumdc#ActiveDevice> .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+# 
+_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDisjointClasses> .
+_:genid11 <http://www.w3.org/2002/07/owl#members> _:genid15 .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid14 .
+_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid13 .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid12 .
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.example.org/eumdc#ClassD> .
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.example.org/eumdc#ClassC> .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.example.org/eumdc#ClassB> .
+_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.example.org/eumdc#ClassA> .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+# 
+_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDisjointClasses> .
+_:genid16 <http://www.w3.org/2002/07/owl#members> _:genid20 .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid19 .
+_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid18 .
+_:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid17 .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.example.org/eumdc#ClassIIb> .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.example.org/eumdc#ClassIIa> .
+_:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.example.org/eumdc#ClassIII> .
+_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.example.org/eumdc#ClassI> .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+# 
+_:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDisjointClasses> .
+_:genid21 <http://www.w3.org/2002/07/owl#members> _:genid31 .
+_:genid31 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid30 .
+_:genid30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid29 .
+_:genid29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid28 .
+_:genid28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid27 .
+_:genid27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid26 .
+_:genid26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid25 .
+_:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid24 .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid23 .
+_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid22 .
+_:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.example.org/eumdc#SoftwareRisk> .
+_:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.example.org/eumdc#RadiationRisk> .
+_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.example.org/eumdc#MaterialRisk> .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.example.org/eumdc#MalfunctionRisk> .
+_:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.example.org/eumdc#InterferenceRisk> .
+_:genid26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.example.org/eumdc#InjuryRisk> .
+_:genid27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.example.org/eumdc#InfectionRisk> .
+_:genid28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.example.org/eumdc#DiagnosticRisk> .
+_:genid29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.example.org/eumdc#CybersecurityRisk> .
+_:genid30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid31 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.example.org/eumdc#ContaminationRisk> .
+_:genid31 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+# 
+_:genid32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDisjointClasses> .
+_:genid32 <http://www.w3.org/2002/07/owl#members> _:genid38 .
+_:genid38 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid37 .
+_:genid37 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid36 .
+_:genid36 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid35 .
+_:genid35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid34 .
+_:genid34 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid33 .
+_:genid33 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid33 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.example.org/eumdc#ProductQuality> .
+_:genid33 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid34 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.example.org/eumdc#PatientHarm> .
+_:genid34 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.example.org/eumdc#DiagnosticErrorCategory> .
+_:genid35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid36 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.example.org/eumdc#DeviceSafety> .
+_:genid36 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid37 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.example.org/eumdc#DevicePerformance> .
+_:genid37 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid38 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.example.org/eumdc#DeviceFailure> .
+_:genid38 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+# 
+_:genid39 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDisjointClasses> .
+_:genid39 <http://www.w3.org/2002/07/owl#members> _:genid43 .
+_:genid43 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid42 .
+_:genid42 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid41 .
+_:genid41 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid40 .
+_:genid40 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid40 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.example.org/eumdc#UserNotice> .
+_:genid40 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid41 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.example.org/eumdc#SafetyAlert> .
+_:genid41 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid42 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.example.org/eumdc#Recall> .
+_:genid42 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid43 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.example.org/eumdc#InSituCorrection> .
+_:genid43 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Rules
+# #
+# #################################################################
+# 
+# 
+_:genid44 <http://www.w3.org/2000/01/rdf-schema#comment> "If a corrective action is Open and linked to an incident of a device, then the manufacturer has an open FSCA."@en .
+_:genid44 <http://www.w3.org/2000/01/rdf-schema#label> "Rule 2: Manufacturer Open FSCA"@en .
+_:genid44 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Imp> .
+_:genid44 <http://www.w3.org/2003/11/swrl#body> _:genid53 .
+_:genid53 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid51 .
+_:genid51 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid49 .
+_:genid49 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid47 .
+_:genid47 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid45 .
+_:genid45 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid45 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid46 .
+_:genid46 <http://www.w3.org/2003/11/swrl#argument2> <urn:swrl:var#m> .
+_:genid46 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d> .
+_:genid46 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.example.org/eumdc#manufacturedBy> .
+_:genid46 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> .
+_:genid45 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid47 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid48 .
+_:genid48 <http://www.w3.org/2003/11/swrl#argument2> <urn:swrl:var#d> .
+_:genid48 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#inc> .
+_:genid48 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.example.org/eumdc#involvesDevice> .
+_:genid48 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> .
+_:genid47 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid49 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid50 .
+_:genid50 <http://www.w3.org/2003/11/swrl#argument2> <urn:swrl:var#inc> .
+_:genid50 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#ca> .
+_:genid50 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.example.org/eumdc#addressesIncident> .
+_:genid50 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> .
+_:genid49 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid51 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid52 .
+_:genid52 <http://www.w3.org/2003/11/swrl#argument2> "Open" .
+_:genid52 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#ca> .
+_:genid52 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.example.org/eumdc#fscaStatus> .
+_:genid52 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> .
+_:genid51 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid53 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid54 .
+_:genid54 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#ca> .
+_:genid54 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.example.org/eumdc#CorrectiveAction> .
+_:genid54 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid53 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid44 <http://www.w3.org/2003/11/swrl#head> _:genid55 .
+_:genid55 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid55 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid56 .
+_:genid56 <http://www.w3.org/2003/11/swrl#argument2> <urn:swrl:var#ca> .
+_:genid56 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#m> .
+_:genid56 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.example.org/eumdc#hasOpenFSCA> .
+_:genid56 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> .
+_:genid55 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid57 <http://www.w3.org/2000/01/rdf-schema#comment> "If a device has an MDR risk class and is implantable, classify it as HighRiskImplantable."@en .
+_:genid57 <http://www.w3.org/2000/01/rdf-schema#label> "Rule 1: High Risk Implantable Classification"@en .
+_:genid57 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Imp> .
+_:genid57 <http://www.w3.org/2003/11/swrl#body> _:genid64 .
+_:genid64 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid62 .
+_:genid62 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid60 .
+_:genid60 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid58 .
+_:genid58 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid58 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid59 .
+_:genid59 <http://www.w3.org/2003/11/swrl#argument2> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+_:genid59 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d> .
+_:genid59 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.example.org/eumdc#isImplantable> .
+_:genid59 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> .
+_:genid58 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid60 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid61 .
+_:genid61 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#r> .
+_:genid61 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.example.org/eumdc#MDRRiskClass> .
+_:genid61 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid60 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid62 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid63 .
+_:genid63 <http://www.w3.org/2003/11/swrl#argument2> <urn:swrl:var#r> .
+_:genid63 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d> .
+_:genid63 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.example.org/eumdc#hasRiskClass> .
+_:genid63 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> .
+_:genid62 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid64 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid65 .
+_:genid65 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d> .
+_:genid65 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.example.org/eumdc#Device> .
+_:genid65 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid64 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid57 <http://www.w3.org/2003/11/swrl#head> _:genid66 .
+_:genid66 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid66 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid67 .
+_:genid67 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d> .
+_:genid67 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.example.org/eumdc#HighRiskImplantable> .
+_:genid67 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid66 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid68 <http://www.w3.org/2000/01/rdf-schema#comment> "If an incident involves a risk with Critical severity and an IVD device, classify it as CriticalIVDIncident."@en .
+_:genid68 <http://www.w3.org/2000/01/rdf-schema#label> "Rule 3: Critical IVD Incident Classification"@en .
+_:genid68 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Imp> .
+_:genid68 <http://www.w3.org/2003/11/swrl#body> _:genid77 .
+_:genid77 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid75 .
+_:genid75 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid73 .
+_:genid73 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid71 .
+_:genid71 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid69 .
+_:genid69 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid69 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid70 .
+_:genid70 <http://www.w3.org/2003/11/swrl#argument2> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+_:genid70 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d> .
+_:genid70 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.example.org/eumdc#isIvd> .
+_:genid70 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> .
+_:genid69 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid71 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid72 .
+_:genid72 <http://www.w3.org/2003/11/swrl#argument2> <urn:swrl:var#d> .
+_:genid72 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#inc> .
+_:genid72 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.example.org/eumdc#involvesDevice> .
+_:genid72 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> .
+_:genid71 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid73 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid74 .
+_:genid74 <http://www.w3.org/2003/11/swrl#argument2> "Critical" .
+_:genid74 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#r> .
+_:genid74 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.example.org/eumdc#severity> .
+_:genid74 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> .
+_:genid73 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid75 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid76 .
+_:genid76 <http://www.w3.org/2003/11/swrl#argument2> <urn:swrl:var#r> .
+_:genid76 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#inc> .
+_:genid76 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.example.org/eumdc#involvesRisk> .
+_:genid76 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> .
+_:genid75 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid77 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid78 .
+_:genid78 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#inc> .
+_:genid78 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.example.org/eumdc#Incident> .
+_:genid78 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid77 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid68 <http://www.w3.org/2003/11/swrl#head> _:genid79 .
+_:genid79 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid79 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid80 .
+_:genid80 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#inc> .
+_:genid80 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.example.org/eumdc#CriticalIVDIncident> .
+_:genid80 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid79 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+# Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/
